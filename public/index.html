@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Detect & Humanizer Platform</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/js/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>AI Content Detection & Humanization</h1>
+        <nav>
+            <a href="#detect">Detect AI</a> |
+            <a href="#humanize">Humanize Content</a> |
+            <a href="#developer">Developer</a>
+        </nav>
+    </header>
+    <main>
+        <section id="detect">
+            <h2>Detect AI Content</h2>
+            <form id="detect-form">
+                <textarea id="detect-text" rows="6" placeholder="Paste or type your text..."></textarea>
+                <input type="file" id="detect-file" accept=".txt,.pdf">
+                <button type="submit">Analyze</button>
+            </form>
+            <div id="detect-result"></div>
+        </section>
+        <section id="humanize">
+            <h2>Humanize Content</h2>
+            <form id="humanize-form">
+                <textarea id="humanize-text" rows="6" placeholder="Paste or type your text..."></textarea>
+                <select id="humanize-level">
+                    <option value="light">Light</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="heavy">Heavy</option>
+                </select>
+                <button type="submit">Humanize</button>
+            </form>
+            <div id="humanize-result"></div>
+        </section>
+        <section id="developer">
+            <h2>Developer Dashboard</h2>
+            <div id="api-key-section">
+                <button id="create-api-key">Create API Key</button>
+                <ul id="api-key-list"></ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 AI Humanizer Platform</p>
+    </footer>
+</body>
+</html>

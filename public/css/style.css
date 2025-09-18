@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; background: #f7f7f7; margin: 0; }
+header { background: #222; color: #fff; padding: 1em 0; text-align: center; }
+nav a { color: #fff; margin: 0 1em; text-decoration: none; }
+main { max-width: 800px; margin: 2em auto; background: #fff; padding: 2em; border-radius: 8px; box-shadow: 0 2px 8px #0001; }
+section { margin-bottom: 2em; }
+textarea { width: 100%; margin-bottom: 1em; }
+button { background: #007bff; color: #fff; border: none; padding: 0.5em 1.5em; border-radius: 4px; cursor: pointer; }
+button:hover { background: #0056b3; }
+footer { text-align: center; color: #888; margin: 2em 0 0 0; }
+#detect-result, #humanize-result { margin-top: 1em; padding: 1em; background: #f0f8ff; border-radius: 4px; min-height: 2em; }
+#api-key-list { list-style: none; padding: 0; }
+#api-key-list li { background: #e9ecef; margin: 0.5em 0; padding: 0.5em; border-radius: 4px; }
